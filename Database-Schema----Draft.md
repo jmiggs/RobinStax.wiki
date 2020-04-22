@@ -42,6 +42,7 @@ This is the working schema for the RobinStax app.
 | ticker        | string        | not null, indexed, unique  |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
+|list_id        | integer       |not null, foreign key|
 
 * user_id references users (as the owner of the asset)
 * index on used_id
