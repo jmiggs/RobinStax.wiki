@@ -1,3 +1,4 @@
+```javascript
 {
     entities: {
         users: {
@@ -69,3 +70,4 @@
         listForm:  ["Watchlist name cannot be blank"]
     },
 }
+```
