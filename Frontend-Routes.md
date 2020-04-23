@@ -27,7 +27,7 @@ Routes listed below will be defined in `App`. The component each route will rend
   * `AssetComponent`
 * /lists/:listid
   * `ListComponent`
-    * 'ListComponentItem`
+    * `ListComponentItem`
 
 
 
