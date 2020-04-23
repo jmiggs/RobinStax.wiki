@@ -27,6 +27,6 @@
 
 notes: 
 * delete reference to lists for the asset. I dont think the asset will care what list its on. only the list will care what assets it has.
-* 
+* will need to make routes for the 3rd party API.
 
 
