@@ -30,6 +30,8 @@ Routes listed below will be defined in `App`. The component each route will rend
     * `ListComponentItem`
 
 
+Note: considering nesting assetcomponent under portfolio..
+
 
 
 
