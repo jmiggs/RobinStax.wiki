@@ -12,7 +12,7 @@ RobinStax is a clone of Robinhood where users can create watchlists of stocks, a
   * Top Movers
 
 #### 3. QuickMenu & Assets (**2 days**, May 4, May 5)
-  * user can view owned stocks and created watchlists in quickmenu
+  * user can view 'owned' stocks and created watchlists in quickmenu
   * user can view asset information. Current & Historical info
     * other asset components such as analyst rating, earnings
 #### 4. Search & Watchlists (**2 days**, May 6, May 7)
