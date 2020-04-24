@@ -1,12 +1,6 @@
 # RobinStax DB Schema
 This is the working schema for the RobinStax app.
 
-#### Notes:
-* not sure if it's better to have a database table for each ticker symbol but that would mean that the database will need to update every 24 hours (or at a interval of my choosing). Database will then get very large...
-* I thought it would be better to just save the ticker symbol (since those are unique) as assets are 'watched' or 'bought' (hence the ticker columns in the Asset and WatchListItem tables). The relevant data of the assets could then be dynamically updated only when needed through request to the 3rd party API. *Will need clarification.*
-* It may be possible to combine WL item and Asset into one table. *Will need clarification*
-
-
 ## Users
 | column name   | datatype      | details |
 | ------------- |:-------------:| -------:|
