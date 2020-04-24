@@ -4,9 +4,9 @@ Components are organized as follows:
 * Root
   * App
     * Navbar
-    * Quicklook 
+    * Quicklook (will render either quickmenu or quickorder)
       * QuickMenu (this is where the user can see owned assets, and can select his/her watchlists to view)
-      * QuickOrder 
+      * QuickOrder (where users can buy/sell assets)
     * Main Component
     * Footer
 
