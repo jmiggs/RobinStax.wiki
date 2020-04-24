@@ -10,7 +10,7 @@
 * `POST /api/users` - signup
 
 ##### `session`
-* 'POST /api/session` - login
+* `POST /api/session` - login
 * `DELETE /api/session` - logout
 
 ##### `assets`
@@ -25,8 +25,9 @@
 * `PATCH /api/lists/:id` - adding/removing assets to list
 * `DELETE /api/lists/:id` - delete list
 
-notes: 
-* delete reference to lists for the asset. I dont think the asset will care what list its on. only the list will care what assets it has.
-* will need to make routes for the 3rd party API.
+#### 'data'
+* `GET /iex/data/:tickersym` - fetch asset information using ticker, using IEX 3rd party API
+
+
 
 
