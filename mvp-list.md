@@ -1,4 +1,5 @@
 # MVP LIST
+RobinStax is a clone of Robinhood where users can create watchlists of stocks, and can pretend to own stocks as if they were themselves wolves of Wall Street.
 
 #### 1. Front&Backend Auth Pattern (**2 days**, Apr 27, Apr 28)
   * user sign up, login, logout
