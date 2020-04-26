@@ -1,7 +1,7 @@
 # RobinStax DB Schema
 This is the working schema for the RobinStax app.
 
-## Users
+## `users`
 | column name   | datatype      | details |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
@@ -16,7 +16,7 @@ This is the working schema for the RobinStax app.
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Watchlists
+## `watchlists`
 | column name   | datatype      | details |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
@@ -28,7 +28,7 @@ This is the working schema for the RobinStax app.
 * user_id references users (as the owner of the watch list)
 * index on user_id
 
-## Asset
+## `asset`
 | column name   | datatype      | details |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
