@@ -2,7 +2,7 @@
 This is the working schema for the RobinStax app.
 
 ## `users`
-| column name   | datatype      | details |
+| **column name**   | **datatype**    | **details** |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
 | username      | string        | not null, indexed, unique   |
@@ -17,7 +17,7 @@ This is the working schema for the RobinStax app.
 * index on session_token, unique: true
 
 ## `watchlists`
-| column name   | datatype      | details |
+| **column name**   | **datatype**      | **details** |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
 | user_id       | integer       | not null, foreign key   |
@@ -29,7 +29,7 @@ This is the working schema for the RobinStax app.
 * index on user_id
 
 ## `asset`
-| column name   | datatype      | details |
+| **column name**   | **datatype**      | **details** |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
 | user_id       | integer       | not null, foreign key   |
