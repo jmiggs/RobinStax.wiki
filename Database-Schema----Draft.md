@@ -31,7 +31,7 @@ This is the working schema for the RobinStax app.
 * user_id references users (as the owner of the watch list)
 
 
-## `asset`
+## `assets`
 | **column name**   | **datatype**      | **details** |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
@@ -39,13 +39,12 @@ This is the working schema for the RobinStax app.
 | ticker        | string        | not null, indexed, unique  |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
-|list_id        | integer       |not null, foreign key|
+
 
 * user_id references users (as the owner of the asset)
 * index on used_id
 * index on ticker, unique: true
-* list_id references WatchList
-* index on list_id
+
 
 
 
