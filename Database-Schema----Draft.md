@@ -16,7 +16,7 @@ This is the working schema for the RobinStax app.
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
-* assets will be an array and will contain subarrays that reference owned stock ids and how many of that stock is owned. 
+* assets will be an array and will contain subarrays that reference owned stock and how many of that stock is owned. 
 
 ## `watchlists`
 | **column name**   | **datatype**      | **details** |
@@ -38,11 +38,25 @@ This is the working schema for the RobinStax app.
 | ticker        | string        | not null, indexed, unique  |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
+| user_id       | integer      | not null, foreign key |
 
+* user_id references users 
+* index on user_id
 
+## `watchListItems`
+| **column name**   | **datatype**      | **details** |
+| ------------- |:-------------:| -------:|
+| id            | integer       | not null, primary key   |
+| ticker        | string        | not null, indexed, unique  |
+| created_at    | datetime      | not null |
+| updated_at    | date          | not null |
+| list_id       |integer | not null
 
 
 * index on ticker, unique: true
+* index on list_id
+* list_id references watchlists
+
 
 
 
