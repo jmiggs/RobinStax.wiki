@@ -29,7 +29,7 @@ This is the working schema for the RobinStax app.
 
 
 * user_id references users (as the owner of the watch list)
-* index on user_id
+
 
 ## `asset`
 | **column name**   | **datatype**      | **details** |
