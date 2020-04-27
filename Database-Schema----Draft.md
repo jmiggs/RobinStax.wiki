@@ -16,6 +16,7 @@ This is the working schema for the RobinStax app.
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
+* assets will be an array and will contain subarrays that reference owned stock ids and how many of that stock is owned. 
 
 ## `watchlists`
 | **column name**   | **datatype**      | **details** |
