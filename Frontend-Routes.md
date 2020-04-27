@@ -12,25 +12,23 @@ Components are organized as follows:
 
 Routes listed below will be defined in `App`. The component each route will render is also listed below each route, along with sub-components The components below will render below the `Navbar`, to the left of the `Quicklook`.
 
-* /
+* `/`
   * `Welcome`
-* /portfolio/:userid
+* `/portfolio/:userid`
   * `Portfolio`
     * `Dashboard`
     * `Top Movers`
     * `News`
-* /login
+* `/login`
   * `SessionForm`
-* /signup
+* `/signup`
   * `SessionForm`
-* /assets/:assetid
+* `/assets/:assetid`
   * `AssetComponent`
-* /lists/:listid
+* `/lists/:listid`
   * `ListComponent`
     * `ListComponentItem`
 
-
-Note: considering nesting assetcomponent under portfolio..
 
 
 
