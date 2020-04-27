@@ -35,14 +35,13 @@ This is the working schema for the RobinStax app.
 | **column name**   | **datatype**      | **details** |
 | ------------- |:-------------:| -------:|
 | id            | integer       | not null, primary key   |
-| user_id       | integer       | not null, foreign key   |
 | ticker        | string        | not null, indexed, unique  |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
 
 
-* user_id references users (as the owner of the asset)
-* index on used_id
+
+
 * index on ticker, unique: true
 
 
