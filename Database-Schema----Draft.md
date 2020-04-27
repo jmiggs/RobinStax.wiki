@@ -26,6 +26,7 @@ This is the working schema for the RobinStax app.
 | name          | string        | not null |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
+| asset_id      | integer       |          |
 
 * user_id references users (as the owner of the watch list)
 * index on user_id
