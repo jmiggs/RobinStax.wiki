@@ -11,7 +11,7 @@ This is the working schema for the RobinStax app.
 | session_token | string        | not null, indexed, unique |
 | created_at    | datetime      | not null |
 | updated_at    | date          | not null |
-| assets        | array         |.         |
+| assets        | string        |array: true     |
 
 * index on username, unique: true
 * index on email, unique: true
