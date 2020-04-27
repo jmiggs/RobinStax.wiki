@@ -14,7 +14,7 @@ Routes listed below will be defined in `App`. The component each route will rend
 
 * `/`
   * `Welcome`
-* `/portfolio/:userid`
+* `/portfolio/:userId`
   * `Portfolio`
     * `Dashboard`
     * `Top Movers`
@@ -23,9 +23,9 @@ Routes listed below will be defined in `App`. The component each route will rend
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/assets/:assetid`
+* `/assets/:assetId`
   * `AssetComponent`
-* `/lists/:listid`
+* `/lists/:listId`
   * `ListComponent`
     * `ListComponentItem`
 
