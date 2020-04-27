@@ -15,7 +15,7 @@
 
 ##### `assets`
 * `GET /api/asset/:id` - returns asset
-* `POST /api/assets` - for buying an asset first time
+* `POST /api/assets` - for 'buying' an asset first time
 * `PATCH /api/assets/:id` - for buying/selling asset
 * `DELETE /api/assets/:id` - expunge asset (sell all)
 
@@ -26,7 +26,7 @@
 * `DELETE /api/lists/:id` - delete list
 
 #### 'data'
-* `GET /iex/data/:tickersym` - fetch asset information using ticker, using IEX 3rd party API
+* `GET /iex/data/:ticker_sym` - fetch asset information using ticker, using IEX 3rd party API
 
 
 
